@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_component_links",
+  "info": {
+    "displayName": "Link",
+    "icon": "attachment"
+  },
+  "options": {},
+  "attributes": {
+    "href": {
+      "type": "string",
+      "default": "#",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": false
+    },
+    "isExternal": {
+      "type": "boolean",
+      "required": false
+    }
+  },
+  "config": {}
+}
