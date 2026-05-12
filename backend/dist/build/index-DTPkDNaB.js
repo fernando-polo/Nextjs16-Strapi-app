@@ -1,0 +1,1 @@
+import{h as s,t as r,ct as o,cu as u}from"./strapi-Ro185ajw.js";function m(t,a){s(2,arguments);var e=r(t),n=r(a);return e.getTime()>n.getTime()}function g(t,a){s(2,arguments);var e=u(a);return o(t,-e)}export{m as i,g as s};
